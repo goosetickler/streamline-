@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "rosteredNote": "Estimated rostered level, not measured percentages. Low = less widely rostered (more likely available); Medium = mixed; High = widely rostered (less likely available).",
   "weeks": {
     "10": {
@@ -255,6 +255,91 @@
           "position": "TE",
           "rostered": "Low",
           "summary": "Engram caught six passes for 74 yards against Las Vegas and faces Pittsburgh on Friday. His recent receiving volume is encouraging, but it has not established a reliable touchdown floor."
+        }
+      ]
+    },
+    "13": {
+      "updated": "2026-12-01",
+      "players": [
+        {
+          "rank": 1,
+          "name": "Chimere Dike",
+          "team": "TEN",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Dike has drawn 15 targets across two games since Wan'Dale Robinson's season-ending injury and faces Washington at home. Carnell Tate remains a major part of the passing attack, and Dike has not scored in either of those games."
+        },
+        {
+          "rank": 2,
+          "name": "Will Shipley",
+          "team": "PHI",
+          "position": "RB",
+          "rostered": "Low",
+          "summary": "Shipley rushed for 46 yards on 10 attempts against Dallas after Saquon Barkley departed with a stinger, giving him a possible starting opportunity at Arizona. Barkley's availability and a potential return by Tank Bigsby could reduce his workload."
+        },
+        {
+          "rank": 3,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Cameron caught five passes for 58 yards against Tennessee and could retain a larger receiving role at Chicago while Parker Washington recovers from a shoulder injury. Washington's return would threaten Cameron's playing time."
+        },
+        {
+          "rank": 4,
+          "name": "Makai Lemon",
+          "team": "PHI",
+          "position": "WR",
+          "rostered": "Medium",
+          "summary": "Lemon has reached five catches and 51 receiving yards in four of his last five games and visits Arizona this week. DeVonta Smith remains the primary receiver, and any extra opportunities from Dallas Goedert's shoulder injury depend on Goedert's availability."
+        },
+        {
+          "rank": 5,
+          "name": "Malachi Fields",
+          "team": "NYG",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Fields turned eight targets into 140 yards and a touchdown against Indianapolis and has earned substantial playing time ahead of the San Francisco matchup. His reliance on long completions makes another explosive box score uncertain."
+        },
+        {
+          "rank": 6,
+          "name": "Konata Mumpfield",
+          "team": "LAR",
+          "position": "WR",
+          "rostered": "Medium",
+          "summary": "Mumpfield has accumulated 150 receiving yards over two games with Puka Nacua sidelined and gets another opportunity Thursday against Kansas City. A difficult matchup and the eventual return of Davante Adams could limit his value."
+        },
+        {
+          "rank": 7,
+          "name": "Samaje Perine",
+          "team": "CIN",
+          "position": "RB",
+          "rostered": "Medium",
+          "summary": "Perine gained 64 rushing yards on 14 carries against New Orleans and has a chance to contribute again at Cleveland. Chase Brown remains involved and Perine received no passing targets last week."
+        },
+        {
+          "rank": 8,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "position": "QB",
+          "rostered": "Low",
+          "summary": "Milton threw for 331 yards and three touchdowns against Dallas while adding a rushing score, making him an intriguing streaming option at Arizona. His limited track record as a starter leaves considerable uncertainty about repeat production."
+        },
+        {
+          "rank": 9,
+          "name": "Sam Roush",
+          "team": "CHI",
+          "position": "TE",
+          "rostered": "Low",
+          "summary": "Roush caught five passes for 31 yards after Colston Loveland suffered a knee injury and could start against Jacksonville with Cole Kmet also sidelined. The rookie has limited established receiving production and Jacksonville presents a challenging matchup."
+        },
+        {
+          "rank": 10,
+          "name": "Treylon Burks",
+          "team": "WAS",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Burks has recorded 308 receiving yards this season and could see more work at Tennessee following Antonio Williams' knee surgery. Stefon Diggs and Chig Okonkwo remain competition for targets, so Burks is a speculative depth addition."
         }
       ]
     }
