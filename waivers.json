@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "rosteredNote": "Estimated rostered level, not measured percentages. Low = less widely rostered (more likely available); Medium = mixed; High = widely rostered (less likely available).",
   "weeks": {
     "10": {
@@ -340,6 +340,91 @@
           "position": "WR",
           "rostered": "Low",
           "summary": "Burks has recorded 308 receiving yards this season and could see more work at Tennessee following Antonio Williams' knee surgery. Stefon Diggs and Chig Okonkwo remain competition for targets, so Burks is a speculative depth addition."
+        }
+      ]
+    },
+    "14": {
+      "updated": "2026-12-08",
+      "players": [
+        {
+          "rank": 1,
+          "name": "Pat Bryant",
+          "team": "DEN",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Bryant caught eight passes for 115 yards and two scores against Miami and travels to face the Jets this week. Courtland Sutton and Jaylen Waddle still compete for targets, making his breakout difficult to project forward."
+        },
+        {
+          "rank": 2,
+          "name": "Justice Hill",
+          "team": "BAL",
+          "position": "RB",
+          "rostered": "Medium",
+          "summary": "Hill accumulated 291 scrimmage yards over his four games before Baltimore's bye and returns against Tampa Bay. Derrick Henry remains the starter, so Hill is more attractive in reception-based formats than as a guaranteed lead back."
+        },
+        {
+          "rank": 3,
+          "name": "Dylan Sampson",
+          "team": "CLE",
+          "position": "RB",
+          "rostered": "Medium",
+          "summary": "Sampson opened the Cincinnati game with a 17-yard touchdown run and has increasingly shared playing time with Quinshon Judkins ahead of Atlanta's visit. His limited rushing volume since returning from injury leaves him dependent on receiving work and efficiency."
+        },
+        {
+          "rank": 4,
+          "name": "Sione Vaki",
+          "team": "DET",
+          "position": "RB",
+          "rostered": "Low",
+          "summary": "Vaki gained 50 rushing yards on nine attempts after Jahmyr Gibbs exited against Atlanta, giving him potential upside against Tennessee. Gibbs was reportedly cleared to return, so Vaki could remain a backup rather than inherit the starting job."
+        },
+        {
+          "rank": 5,
+          "name": "Cam Ward",
+          "team": "TEN",
+          "position": "QB",
+          "rostered": "Medium",
+          "summary": "Ward has passed for at least 230 yards in five consecutive games and visits Detroit in Week 14. His recent rushing touchdowns boost his ceiling but cannot be counted on every week."
+        },
+        {
+          "rank": 6,
+          "name": "Keenan Allen",
+          "team": "SF",
+          "position": "WR",
+          "rostered": "Medium",
+          "summary": "Allen produced 99 receiving yards and a touchdown in Week 13 with Deebo Samuel absent and faces the Rams next. Samuel's availability could change the distribution of targets and reduce Allen's workload."
+        },
+        {
+          "rank": 7,
+          "name": "Audric Estime",
+          "team": "NO",
+          "position": "RB",
+          "rostered": "Low",
+          "summary": "Estime rushed for 106 yards on 19 attempts in Week 13 and gets Carolina next. Travis Etienne remains part of the backfield, leaving Estime's future carry share uncertain."
+        },
+        {
+          "rank": 8,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "position": "WR",
+          "rostered": "Medium",
+          "summary": "Douglas has averaged just over seven targets per game since returning in Week 7 and faces Chicago on Sunday. Inconsistent conversion of those opportunities into catches makes him a volatile flex option."
+        },
+        {
+          "rank": 9,
+          "name": "Shedeur Sanders",
+          "team": "CLE",
+          "position": "QB",
+          "rostered": "Low",
+          "summary": "Sanders threw two touchdown passes and ran for 75 yards against Cincinnati before this week's home game against Atlanta. He has made only two starts this season, leaving his fantasy floor uncertain."
+        },
+        {
+          "rank": 10,
+          "name": "AJ Barner",
+          "team": "SEA",
+          "position": "TE",
+          "rostered": "Medium",
+          "summary": "Barner scored twice on short rushing plays against Dallas and faces the Giants this week. His modest receiving workload means he may disappoint when Seattle does not give him goal-line carries."
         }
       ]
     }
