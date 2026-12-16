@@ -12,7 +12,20 @@
           "team": "NO",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Tyson drew five targets on just 16 routes in his NFL debut, giving him a path to a much bigger role in New Orleans. He is still ramping up after a hamstring injury, so treat him as an upside stash rather than an automatic starter."
+          "summary": "Tyson drew five targets on just 16 routes in his NFL debut, giving him a path to a much bigger role in New Orleans. He is still ramping up after a hamstring injury, so treat him as an upside stash rather than an automatic starter.",
+          "matchup": {
+            "week": 10,
+            "opponent": "vs CAR"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 24,
+            "targets": 5,
+            "receiving_yards": 30,
+            "receptions": 4,
+            "points": 7,
+            "previous": []
+          }
         },
         {
           "rank": 2,
@@ -20,7 +33,43 @@
           "team": "NE",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Rhamondre Stevenson's knee injury has opened a path to lead-back touches for Kiner, who has been productive with his carries. His value depends on Stevenson and TreVeyon Henderson's health, so keep an eye on the injury reports."
+          "summary": "Rhamondre Stevenson's knee injury has opened a path to lead-back touches for Kiner, who has been productive with his carries. His value depends on Stevenson and TreVeyon Henderson's health, so keep an eye on the injury reports.",
+          "matchup": {
+            "week": 10,
+            "opponent": "@ DET"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 17,
+            "carries": 8,
+            "targets": 0,
+            "rushing_yards": 55,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 11.5,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 11,
+                "carries": 4,
+                "targets": 0,
+                "rushing_yards": 13,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 1.3
+              },
+              {
+                "week": 8,
+                "snapPct": 18,
+                "carries": 7,
+                "targets": 0,
+                "rushing_yards": 38,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 3.8
+              }
+            ]
+          }
         },
         {
           "rank": 3,
@@ -28,7 +77,37 @@
           "team": "NE",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Douglas has become a useful PPR option and recently drew a season-high nine targets for New England. His receiving volume is encouraging, but the Patriots have enough pass catchers to make his weekly floor uncertain."
+          "summary": "Douglas has become a useful PPR option and recently drew a season-high nine targets for New England. His receiving volume is encouraging, but the Patriots have enough pass catchers to make his weekly floor uncertain.",
+          "matchup": {
+            "week": 10,
+            "opponent": "@ DET"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 68,
+            "targets": 9,
+            "receiving_yards": 102,
+            "receptions": 5,
+            "points": 15.2,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 65,
+                "targets": 4,
+                "receiving_yards": 23,
+                "receptions": 3,
+                "points": 5.3
+              },
+              {
+                "week": 8,
+                "snapPct": 65,
+                "targets": 3,
+                "receiving_yards": 76,
+                "receptions": 3,
+                "points": 16.6
+              }
+            ]
+          }
         },
         {
           "rank": 4,
@@ -36,7 +115,29 @@
           "team": "HOU",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Dell turned nine targets into 105 yards and a touchdown against the Chargers, flashing the upside that made him a fantasy target. He's still working back into a full route share after a long injury absence, so expect some week-to-week volatility."
+          "summary": "Dell turned nine targets into 105 yards and a touchdown against the Chargers, flashing the upside that made him a fantasy target. He's still working back into a full route share after a long injury absence, so expect some week-to-week volatility.",
+          "matchup": {
+            "week": 10,
+            "opponent": "@ CLE"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 47,
+            "targets": 9,
+            "receiving_yards": 105,
+            "receptions": 4,
+            "points": 20.5,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 23,
+                "targets": 1,
+                "receiving_yards": 43,
+                "receptions": 1,
+                "points": 5.5
+              }
+            ]
+          }
         },
         {
           "rank": 5,
@@ -44,7 +145,33 @@
           "team": "NO",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Estime ran 15 times for 72 yards and a touchdown as New Orleans searched for backfield production. He could help in the short term, but Travis Etienne's return threatens to cut into his workload."
+          "summary": "Estime ran 15 times for 72 yards and a touchdown as New Orleans searched for backfield production. He could help in the short term, but Travis Etienne's return threatens to cut into his workload.",
+          "matchup": {
+            "week": 10,
+            "opponent": "vs CAR"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 47,
+            "carries": 15,
+            "targets": 1,
+            "rushing_yards": 72,
+            "receiving_yards": 5,
+            "receptions": 1,
+            "points": 14.7,
+            "previous": [
+              {
+                "week": 6,
+                "snapPct": 30,
+                "carries": 9,
+                "targets": 0,
+                "rushing_yards": 19,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 7.9
+              }
+            ]
+          }
         },
         {
           "rank": 6,
@@ -52,7 +179,43 @@
           "team": "SF",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Black rushed for 70 yards on 11 carries and has emerged as San Francisco's clear backup to Christian McCaffrey. His increased usage is promising, but he's primarily a high-upside handcuff while McCaffrey is healthy."
+          "summary": "Black rushed for 70 yards on 11 carries and has emerged as San Francisco's clear backup to Christian McCaffrey. His increased usage is promising, but he's primarily a high-upside handcuff while McCaffrey is healthy.",
+          "matchup": {
+            "week": 10,
+            "opponent": "@ DAL"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 25,
+            "carries": 11,
+            "targets": 0,
+            "rushing_yards": 70,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 7,
+            "previous": [
+              {
+                "week": 6,
+                "snapPct": 23,
+                "carries": 8,
+                "targets": 1,
+                "rushing_yards": 34,
+                "receiving_yards": 3,
+                "receptions": 1,
+                "points": 4.7
+              },
+              {
+                "week": 7,
+                "snapPct": 47,
+                "carries": 12,
+                "targets": 3,
+                "rushing_yards": 63,
+                "receiving_yards": -4,
+                "receptions": 1,
+                "points": 12.9
+              }
+            ]
+          }
         },
         {
           "rank": 7,
@@ -60,7 +223,37 @@
           "team": "MIA",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Douglas caught six of eight targets against Detroit and is earning a meaningful role in Miami's passing game. The target volume makes him interesting, but shaky quarterback play could limit his weekly ceiling."
+          "summary": "Douglas caught six of eight targets against Detroit and is earning a meaningful role in Miami's passing game. The target volume makes him interesting, but shaky quarterback play could limit his weekly ceiling.",
+          "matchup": {
+            "week": 10,
+            "opponent": "@ IND"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 74,
+            "targets": 8,
+            "receiving_yards": 70,
+            "receptions": 6,
+            "points": 13,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 68,
+                "targets": 3,
+                "receiving_yards": 70,
+                "receptions": 2,
+                "points": 21
+              },
+              {
+                "week": 8,
+                "snapPct": 86,
+                "targets": 6,
+                "receiving_yards": 43,
+                "receptions": 4,
+                "points": 8.3
+              }
+            ]
+          }
         },
         {
           "rank": 8,
@@ -68,7 +261,37 @@
           "team": "WAS",
           "position": "TE",
           "rostered": "Medium",
-          "summary": "Okonkwo has been drawing steady targets as Washington's main receiving tight end, making him worth a look in PPR leagues. He managed four catches for 24 yards on Thursday, so view him as a depth or streaming option rather than a must-start."
+          "summary": "Okonkwo has been drawing steady targets as Washington's main receiving tight end, making him worth a look in PPR leagues. He managed four catches for 24 yards on Thursday, so view him as a depth or streaming option rather than a must-start.",
+          "matchup": {
+            "week": 10,
+            "opponent": "@ NYG"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 74,
+            "targets": 7,
+            "receiving_yards": 57,
+            "receptions": 6,
+            "points": 11.7,
+            "previous": [
+              {
+                "week": 6,
+                "snapPct": 76,
+                "targets": 7,
+                "receiving_yards": 69,
+                "receptions": 7,
+                "points": 13.9
+              },
+              {
+                "week": 8,
+                "snapPct": 77,
+                "targets": 4,
+                "receiving_yards": 32,
+                "receptions": 2,
+                "points": 5.2
+              }
+            ]
+          }
         },
         {
           "rank": 9,
@@ -76,7 +299,37 @@
           "team": "DAL",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Flournoy has shown useful flashes for Dallas and could see more opportunities if George Pickens remains sidelined. His limited targets against Indianapolis highlight the risk of relying on him as a weekly starter."
+          "summary": "Flournoy has shown useful flashes for Dallas and could see more opportunities if George Pickens remains sidelined. His limited targets against Indianapolis highlight the risk of relying on him as a weekly starter.",
+          "matchup": {
+            "week": 10,
+            "opponent": "vs SF"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 97,
+            "targets": 3,
+            "receiving_yards": 53,
+            "receptions": 2,
+            "points": 7.3,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 78,
+                "targets": 4,
+                "receiving_yards": 70,
+                "receptions": 4,
+                "points": 11
+              },
+              {
+                "week": 8,
+                "snapPct": 68,
+                "targets": 4,
+                "receiving_yards": 38,
+                "receptions": 3,
+                "points": 13.1
+              }
+            ]
+          }
         },
         {
           "rank": 10,
@@ -84,7 +337,43 @@
           "team": "KC",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Kenneth Walker has been ruled out for Week 10, putting Johnson in line for a major role against Atlanta. He's an attractive immediate pickup, but his workload could shrink quickly when Walker returns."
+          "summary": "Kenneth Walker has been ruled out for Week 10, putting Johnson in line for a major role against Atlanta. He's an attractive immediate pickup, but his workload could shrink quickly when Walker returns.",
+          "matchup": {
+            "week": 10,
+            "opponent": "@ ATL"
+          },
+          "usage": {
+            "week": 9,
+            "snapPct": 30,
+            "carries": 6,
+            "targets": 0,
+            "rushing_yards": 34,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 9.4,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 26,
+                "carries": 0,
+                "targets": 3,
+                "rushing_yards": 0,
+                "receiving_yards": 17,
+                "receptions": 2,
+                "points": 3.7
+              },
+              {
+                "week": 8,
+                "snapPct": 19,
+                "carries": 1,
+                "targets": 5,
+                "rushing_yards": 15,
+                "receiving_yards": 128,
+                "receptions": 5,
+                "points": 25.3
+              }
+            ]
+          }
         }
       ]
     },
@@ -97,7 +386,29 @@
           "team": "NO",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Tyson led New Orleans in Week 10 with 13 targets and 11 catches after expanding to 30 routes in just his second game. His snap role is still developing and the Saints' passing efficiency can cap his weekly ceiling."
+          "summary": "Tyson led New Orleans in Week 10 with 13 targets and 11 catches after expanding to 30 routes in just his second game. His snap role is still developing and the Saints' passing efficiency can cap his weekly ceiling.",
+          "matchup": {
+            "week": 11,
+            "opponent": "@ CHI"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 71,
+            "targets": 13,
+            "receiving_yards": 80,
+            "receptions": 11,
+            "points": 19,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 24,
+                "targets": 5,
+                "receiving_yards": 30,
+                "receptions": 4,
+                "points": 7
+              }
+            ]
+          }
         },
         {
           "rank": 2,
@@ -105,7 +416,37 @@
           "team": "SF",
           "position": "WR",
           "rostered": "High",
-          "summary": "Allen caught five of seven targets for 61 yards in his first game with San Francisco, giving him immediate PPR appeal. His route load was only 20 and Mike Evans' eventual return could reduce his opportunities."
+          "summary": "Allen caught five of seven targets for 61 yards in his first game with San Francisco, giving him immediate PPR appeal. His route load was only 20 and Mike Evans' eventual return could reduce his opportunities.",
+          "matchup": {
+            "week": 11,
+            "opponent": "vs MIN"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 48,
+            "targets": 7,
+            "receiving_yards": 61,
+            "receptions": 5,
+            "points": 11.1,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 52,
+                "targets": 7,
+                "receiving_yards": 67,
+                "receptions": 7,
+                "points": 13.7
+              },
+              {
+                "week": 9,
+                "snapPct": 56,
+                "targets": 8,
+                "receiving_yards": 26,
+                "receptions": 4,
+                "points": 6.6
+              }
+            ]
+          }
         },
         {
           "rank": 3,
@@ -113,7 +454,43 @@
           "team": "SF",
           "position": "RB",
           "rostered": "Medium",
-          "summary": "Black has logged double-digit carries in three straight games and scored against Dallas while backing up Christian McCaffrey. His weekly ceiling remains game-script dependent unless McCaffrey misses time."
+          "summary": "Black has logged double-digit carries in three straight games and scored against Dallas while backing up Christian McCaffrey. His weekly ceiling remains game-script dependent unless McCaffrey misses time.",
+          "matchup": {
+            "week": 11,
+            "opponent": "vs MIN"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 40,
+            "carries": 11,
+            "targets": 2,
+            "rushing_yards": 53,
+            "receiving_yards": 13,
+            "receptions": 2,
+            "points": 14.6,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 47,
+                "carries": 12,
+                "targets": 3,
+                "rushing_yards": 63,
+                "receiving_yards": -4,
+                "receptions": 1,
+                "points": 12.9
+              },
+              {
+                "week": 9,
+                "snapPct": 25,
+                "carries": 11,
+                "targets": 0,
+                "rushing_yards": 70,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 7
+              }
+            ]
+          }
         },
         {
           "rank": 4,
@@ -121,7 +498,37 @@
           "team": "MIA",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Douglas has reached 70 receiving yards in three of his last four games and drawn eight targets in each of the last two. Miami's unsettled quarterback play and a difficult Buffalo matchup still make him a volatile flex."
+          "summary": "Douglas has reached 70 receiving yards in three of his last four games and drawn eight targets in each of the last two. Miami's unsettled quarterback play and a difficult Buffalo matchup still make him a volatile flex.",
+          "matchup": {
+            "week": 11,
+            "opponent": "@ BUF"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 84,
+            "targets": 8,
+            "receiving_yards": 71,
+            "receptions": 3,
+            "points": 10.1,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 86,
+                "targets": 6,
+                "receiving_yards": 43,
+                "receptions": 4,
+                "points": 8.3
+              },
+              {
+                "week": 9,
+                "snapPct": 74,
+                "targets": 8,
+                "receiving_yards": 70,
+                "receptions": 6,
+                "points": 13
+              }
+            ]
+          }
         },
         {
           "rank": 5,
@@ -129,7 +536,43 @@
           "team": "IND",
           "position": "RB",
           "rostered": "Low",
-          "summary": "McGowan carried 12 times for 77 yards and a touchdown in Week 10 as Indianapolis leaned heavily on the run. Jonathan Taylor remains the lead back, so McGowan is a complementary option with contingent upside."
+          "summary": "McGowan carried 12 times for 77 yards and a touchdown in Week 10 as Indianapolis leaned heavily on the run. Jonathan Taylor remains the lead back, so McGowan is a complementary option with contingent upside.",
+          "matchup": {
+            "week": 11,
+            "opponent": "@ HOU"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 29,
+            "carries": 12,
+            "targets": 0,
+            "rushing_yards": 77,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 13.7,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 25,
+                "carries": 5,
+                "targets": 0,
+                "rushing_yards": 29,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 2.9
+              },
+              {
+                "week": 9,
+                "snapPct": 31,
+                "carries": 6,
+                "targets": 1,
+                "rushing_yards": 45,
+                "receiving_yards": -3,
+                "receptions": 1,
+                "points": 11.2
+              }
+            ]
+          }
         },
         {
           "rank": 6,
@@ -137,7 +580,37 @@
           "team": "WAS",
           "position": "TE",
           "rostered": "Low",
-          "summary": "Okonkwo drew a season-high eight targets in Week 10 and gets a Bengals defense that has been generous to tight ends. He had a back issue before returning, so confirm his health and expect more volume than touchdown upside."
+          "summary": "Okonkwo drew a season-high eight targets in Week 10 and gets a Bengals defense that has been generous to tight ends. He had a back issue before returning, so confirm his health and expect more volume than touchdown upside.",
+          "matchup": {
+            "week": 11,
+            "opponent": "vs CIN"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 59,
+            "targets": 8,
+            "receiving_yards": 24,
+            "receptions": 4,
+            "points": 6.4,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 77,
+                "targets": 4,
+                "receiving_yards": 32,
+                "receptions": 2,
+                "points": 5.2
+              },
+              {
+                "week": 9,
+                "snapPct": 74,
+                "targets": 7,
+                "receiving_yards": 57,
+                "receptions": 6,
+                "points": 11.7
+              }
+            ]
+          }
         },
         {
           "rank": 7,
@@ -145,7 +618,43 @@
           "team": "TEN",
           "position": "QB",
           "rostered": "Low",
-          "summary": "Ward has delivered more than 200 passing yards and multiple touchdowns in consecutive games as Tennessee has increased its offensive pace. The Cowboys matchup boosts his Week 11 streaming case, but his early-season struggles keep the floor uncertain."
+          "summary": "Ward has delivered more than 200 passing yards and multiple touchdowns in consecutive games as Tennessee has increased its offensive pace. The Cowboys matchup boosts his Week 11 streaming case, but his early-season struggles keep the floor uncertain.",
+          "matchup": {
+            "week": 11,
+            "opponent": "@ DAL"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 100,
+            "attempts": 39,
+            "passing_yards": 231,
+            "passing_tds": 2,
+            "rushing_yards": 39,
+            "receptions": 0,
+            "points": 19.14,
+            "previous": [
+              {
+                "week": 7,
+                "snapPct": 100,
+                "attempts": 31,
+                "passing_yards": 181,
+                "passing_tds": 0,
+                "rushing_yards": 5,
+                "receptions": 0,
+                "points": 5.74
+              },
+              {
+                "week": 8,
+                "snapPct": 100,
+                "attempts": 40,
+                "passing_yards": 304,
+                "passing_tds": 2,
+                "rushing_yards": 41,
+                "receptions": 0,
+                "points": 24.26
+              }
+            ]
+          }
         },
         {
           "rank": 8,
@@ -153,7 +662,37 @@
           "team": "NYJ",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Mitchell drew eight targets in Week 10 and could see an expanded role if Omar Cooper misses time with an ankle injury. Geno Smith's own ankle issue clouds the quarterback situation and creates downside for Mitchell's efficiency."
+          "summary": "Mitchell drew eight targets in Week 10 and could see an expanded role if Omar Cooper misses time with an ankle injury. Geno Smith's own ankle issue clouds the quarterback situation and creates downside for Mitchell's efficiency.",
+          "matchup": {
+            "week": 11,
+            "opponent": "@ LAC"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 87,
+            "targets": 8,
+            "receiving_yards": 59,
+            "receptions": 3,
+            "points": 8.9,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 61,
+                "targets": 9,
+                "receiving_yards": 142,
+                "receptions": 7,
+                "points": 27.2
+              },
+              {
+                "week": 9,
+                "snapPct": 89,
+                "targets": 7,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0
+              }
+            ]
+          }
         },
         {
           "rank": 9,
@@ -161,7 +700,37 @@
           "team": "LV",
           "position": "TE",
           "rostered": "Low",
-          "summary": "Mayer could become a prominent Raiders target if Brock Bowers sits with his ankle issue, and Denver has allowed substantial fantasy production to tight ends. Bowers may be available, so Mayer is a conditional pickup rather than a locked-in starter."
+          "summary": "Mayer could become a prominent Raiders target if Brock Bowers sits with his ankle issue, and Denver has allowed substantial fantasy production to tight ends. Bowers may be available, so Mayer is a conditional pickup rather than a locked-in starter.",
+          "matchup": {
+            "week": 11,
+            "opponent": "@ DEN"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 83,
+            "targets": 3,
+            "receiving_yards": 16,
+            "receptions": 2,
+            "points": 3.8,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 79,
+                "targets": 6,
+                "receiving_yards": 53,
+                "receptions": 5,
+                "points": 10.3
+              },
+              {
+                "week": 9,
+                "snapPct": 76,
+                "targets": 3,
+                "receiving_yards": 37,
+                "receptions": 3,
+                "points": 6.7
+              }
+            ]
+          }
         },
         {
           "rank": 10,
@@ -169,7 +738,37 @@
           "team": "WAS",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Williams has run routes on nearly nine in ten Washington dropbacks across the last three games, giving him a substantial role after Terry McLaurin's injury. His modest target share and inconsistent production make him a speculative add despite a favorable upcoming schedule."
+          "summary": "Williams has run routes on nearly nine in ten Washington dropbacks across the last three games, giving him a substantial role after Terry McLaurin's injury. His modest target share and inconsistent production make him a speculative add despite a favorable upcoming schedule.",
+          "matchup": {
+            "week": 11,
+            "opponent": "vs CIN"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 86,
+            "targets": 2,
+            "receiving_yards": 42,
+            "receptions": 2,
+            "points": 12.2,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 83,
+                "targets": 7,
+                "receiving_yards": 54,
+                "receptions": 5,
+                "points": 10.4
+              },
+              {
+                "week": 9,
+                "snapPct": 84,
+                "targets": 6,
+                "receiving_yards": 25,
+                "receptions": 3,
+                "points": 5.5
+              }
+            ]
+          }
         }
       ]
     },
@@ -182,7 +781,43 @@
           "team": "WAS",
           "position": "RB",
           "rostered": "Medium",
-          "summary": "In his return from a groin injury, Croskey-Merritt carried 13 times for 54 yards and a touchdown, positioning him for useful work against Arizona. Austin Ekeler remains involved, so a dominant workload is not guaranteed."
+          "summary": "In his return from a groin injury, Croskey-Merritt carried 13 times for 54 yards and a touchdown, positioning him for useful work against Arizona. Austin Ekeler remains involved, so a dominant workload is not guaranteed.",
+          "matchup": {
+            "week": 12,
+            "opponent": "@ ARI"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 41,
+            "carries": 13,
+            "targets": 3,
+            "rushing_yards": 54,
+            "receiving_yards": 23,
+            "receptions": 2,
+            "points": 15.7,
+            "previous": [
+              {
+                "week": 4,
+                "snapPct": 45,
+                "carries": 9,
+                "targets": 4,
+                "rushing_yards": 15,
+                "receiving_yards": 35,
+                "receptions": 2,
+                "points": 7
+              },
+              {
+                "week": 5,
+                "snapPct": 35,
+                "carries": 11,
+                "targets": 0,
+                "rushing_yards": 82,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 14.2
+              }
+            ]
+          }
         },
         {
           "rank": 2,
@@ -190,7 +825,37 @@
           "team": "WAS",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Williams caught nine passes for 122 yards against Cincinnati and now faces Arizona. His breakout is promising, but one big game does not establish a dependable weekly target floor."
+          "summary": "Williams caught nine passes for 122 yards against Cincinnati and now faces Arizona. His breakout is promising, but one big game does not establish a dependable weekly target floor.",
+          "matchup": {
+            "week": 12,
+            "opponent": "@ ARI"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 84,
+            "targets": 11,
+            "receiving_yards": 122,
+            "receptions": 9,
+            "points": 21.2,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 84,
+                "targets": 6,
+                "receiving_yards": 25,
+                "receptions": 3,
+                "points": 5.5
+              },
+              {
+                "week": 10,
+                "snapPct": 86,
+                "targets": 2,
+                "receiving_yards": 42,
+                "receptions": 2,
+                "points": 12.2
+              }
+            ]
+          }
         },
         {
           "rank": 3,
@@ -198,7 +863,43 @@
           "team": "BAL",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Hill has exceeded 90 scrimmage yards twice in his last three games and offers receiving value against Houston. Derrick Henry remains a major obstacle to consistent rushing volume."
+          "summary": "Hill has exceeded 90 scrimmage yards twice in his last three games and offers receiving value against Houston. Derrick Henry remains a major obstacle to consistent rushing volume.",
+          "matchup": {
+            "week": 12,
+            "opponent": "@ HOU"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 55,
+            "carries": 6,
+            "targets": 5,
+            "rushing_yards": 69,
+            "receiving_yards": 27,
+            "receptions": 4,
+            "points": 19.6,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 52,
+                "carries": 9,
+                "targets": 3,
+                "rushing_yards": 85,
+                "receiving_yards": 7,
+                "receptions": 3,
+                "points": 18.2
+              },
+              {
+                "week": 10,
+                "snapPct": 48,
+                "carries": 3,
+                "targets": 7,
+                "rushing_yards": 4,
+                "receiving_yards": 34,
+                "receptions": 5,
+                "points": 8.8
+              }
+            ]
+          }
         },
         {
           "rank": 4,
@@ -206,7 +907,37 @@
           "team": "MIA",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Douglas drew ten targets in Week 11 and has a chance to turn that volume into production against the Jets. He caught only two of those passes, illustrating the efficiency risk in Miami's offense."
+          "summary": "Douglas drew ten targets in Week 11 and has a chance to turn that volume into production against the Jets. He caught only two of those passes, illustrating the efficiency risk in Miami's offense.",
+          "matchup": {
+            "week": 12,
+            "opponent": "vs NYJ"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 75,
+            "targets": 10,
+            "receiving_yards": 30,
+            "receptions": 2,
+            "points": 5,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 74,
+                "targets": 8,
+                "receiving_yards": 70,
+                "receptions": 6,
+                "points": 13
+              },
+              {
+                "week": 10,
+                "snapPct": 84,
+                "targets": 8,
+                "receiving_yards": 71,
+                "receptions": 3,
+                "points": 10.1
+              }
+            ]
+          }
         },
         {
           "rank": 5,
@@ -214,7 +945,37 @@
           "team": "TEN",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Dike recorded six receptions for 69 yards against Dallas after Wan'Dale Robinson suffered a season-ending injury. Carnell Tate remains a competing target as Tennessee visits Jacksonville."
+          "summary": "Dike recorded six receptions for 69 yards against Dallas after Wan'Dale Robinson suffered a season-ending injury. Carnell Tate remains a competing target as Tennessee visits Jacksonville.",
+          "matchup": {
+            "week": 12,
+            "opponent": "@ JAX"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 78,
+            "targets": 7,
+            "receiving_yards": 69,
+            "receptions": 6,
+            "points": 13.3,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 82,
+                "targets": 6,
+                "receiving_yards": 71,
+                "receptions": 5,
+                "points": 18.1
+              },
+              {
+                "week": 10,
+                "snapPct": 95,
+                "targets": 3,
+                "receiving_yards": 16,
+                "receptions": 2,
+                "points": 4.1
+              }
+            ]
+          }
         },
         {
           "rank": 6,
@@ -222,7 +983,37 @@
           "team": "LAR",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Puka Nacua's season-ending injury opens receiving opportunities for Mumpfield ahead of Wednesday's game against Green Bay. Matthew Stafford can distribute those targets among several receivers, leaving Mumpfield's weekly workload uncertain."
+          "summary": "Puka Nacua's season-ending injury opens receiving opportunities for Mumpfield ahead of Wednesday's game against Green Bay. Matthew Stafford can distribute those targets among several receivers, leaving Mumpfield's weekly workload uncertain.",
+          "matchup": {
+            "week": 12,
+            "opponent": "vs GB"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 63,
+            "targets": 4,
+            "receiving_yards": 81,
+            "receptions": 3,
+            "points": 11.1,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 50,
+                "targets": 2,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0
+              },
+              {
+                "week": 9,
+                "snapPct": 44,
+                "targets": 2,
+                "receiving_yards": 20,
+                "receptions": 2,
+                "points": 4
+              }
+            ]
+          }
         },
         {
           "rank": 7,
@@ -230,7 +1021,43 @@
           "team": "CLE",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Sampson's receiving role gives him a route to PPR production against Las Vegas following Cleveland's bye. His backup status limits his rushing ceiling unless the backfield rotation changes."
+          "summary": "Sampson's receiving role gives him a route to PPR production against Las Vegas following Cleveland's bye. His backup status limits his rushing ceiling unless the backfield rotation changes.",
+          "matchup": {
+            "week": 12,
+            "opponent": "vs LV"
+          },
+          "usage": {
+            "week": 10,
+            "snapPct": 51,
+            "carries": 4,
+            "targets": 6,
+            "rushing_yards": 6,
+            "receiving_yards": 31,
+            "receptions": 4,
+            "points": 7.7,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 56,
+                "carries": 1,
+                "targets": 8,
+                "rushing_yards": 7,
+                "receiving_yards": 62,
+                "receptions": 6,
+                "points": 12.9
+              },
+              {
+                "week": 9,
+                "snapPct": 64,
+                "carries": 8,
+                "targets": 6,
+                "rushing_yards": 21,
+                "receiving_yards": 27,
+                "receptions": 3,
+                "points": 7.8
+              }
+            ]
+          }
         },
         {
           "rank": 8,
@@ -238,7 +1065,37 @@
           "team": "TB",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Hurst caught five passes for 56 yards and two touchdowns against Detroit before a matchup with Carolina. He ran fewer routes than Chris Godwin and Emeka Egbuka, making a repeat of that scoring output unlikely."
+          "summary": "Hurst caught five passes for 56 yards and two touchdowns against Detroit before a matchup with Carolina. He ran fewer routes than Chris Godwin and Emeka Egbuka, making a repeat of that scoring output unlikely.",
+          "matchup": {
+            "week": 12,
+            "opponent": "vs CAR"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 64,
+            "targets": 7,
+            "receiving_yards": 56,
+            "receptions": 5,
+            "points": 22.6,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 42,
+                "targets": 1,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0
+              },
+              {
+                "week": 9,
+                "snapPct": 1,
+                "targets": 1,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0
+              }
+            ]
+          }
         },
         {
           "rank": 9,
@@ -246,7 +1103,43 @@
           "team": "TEN",
           "position": "QB",
           "rostered": "Medium",
-          "summary": "Ward has surpassed 19 fantasy points in three consecutive games and visits Jacksonville this week. His recent improvement makes him a streaming candidate, but his earlier inconsistency argues against treating him as a set-and-forget starter."
+          "summary": "Ward has surpassed 19 fantasy points in three consecutive games and visits Jacksonville this week. His recent improvement makes him a streaming candidate, but his earlier inconsistency argues against treating him as a set-and-forget starter.",
+          "matchup": {
+            "week": 12,
+            "opponent": "@ JAX"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 100,
+            "attempts": 30,
+            "passing_yards": 248,
+            "passing_tds": 2,
+            "rushing_yards": 3,
+            "receptions": 0,
+            "points": 24.22,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 100,
+                "attempts": 40,
+                "passing_yards": 304,
+                "passing_tds": 2,
+                "rushing_yards": 41,
+                "receptions": 0,
+                "points": 24.26
+              },
+              {
+                "week": 10,
+                "snapPct": 100,
+                "attempts": 39,
+                "passing_yards": 231,
+                "passing_tds": 2,
+                "rushing_yards": 39,
+                "receptions": 0,
+                "points": 19.14
+              }
+            ]
+          }
         },
         {
           "rank": 10,
@@ -254,7 +1147,37 @@
           "team": "DEN",
           "position": "TE",
           "rostered": "Low",
-          "summary": "Engram caught six passes for 74 yards against Las Vegas and faces Pittsburgh on Friday. His recent receiving volume is encouraging, but it has not established a reliable touchdown floor."
+          "summary": "Engram caught six passes for 74 yards against Las Vegas and faces Pittsburgh on Friday. His recent receiving volume is encouraging, but it has not established a reliable touchdown floor.",
+          "matchup": {
+            "week": 12,
+            "opponent": "@ PIT"
+          },
+          "usage": {
+            "week": 11,
+            "snapPct": 45,
+            "targets": 8,
+            "receiving_yards": 74,
+            "receptions": 6,
+            "points": 13.4,
+            "previous": [
+              {
+                "week": 8,
+                "snapPct": 48,
+                "targets": 3,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0
+              },
+              {
+                "week": 9,
+                "snapPct": 51,
+                "targets": 5,
+                "receiving_yards": 33,
+                "receptions": 4,
+                "points": 7.3
+              }
+            ]
+          }
         }
       ]
     },
@@ -267,7 +1190,37 @@
           "team": "TEN",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Dike has drawn 15 targets across two games since Wan'Dale Robinson's season-ending injury and faces Washington at home. Carnell Tate remains a major part of the passing attack, and Dike has not scored in either of those games."
+          "summary": "Dike has drawn 15 targets across two games since Wan'Dale Robinson's season-ending injury and faces Washington at home. Carnell Tate remains a major part of the passing attack, and Dike has not scored in either of those games.",
+          "matchup": {
+            "week": 13,
+            "opponent": "vs WAS"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 94,
+            "targets": 8,
+            "receiving_yards": 27,
+            "receptions": 6,
+            "points": 8.9,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 95,
+                "targets": 3,
+                "receiving_yards": 16,
+                "receptions": 2,
+                "points": 4.1
+              },
+              {
+                "week": 11,
+                "snapPct": 78,
+                "targets": 7,
+                "receiving_yards": 69,
+                "receptions": 6,
+                "points": 13.3
+              }
+            ]
+          }
         },
         {
           "rank": 2,
@@ -275,7 +1228,43 @@
           "team": "PHI",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Shipley rushed for 46 yards on 10 attempts against Dallas after Saquon Barkley departed with a stinger, giving him a possible starting opportunity at Arizona. Barkley's availability and a potential return by Tank Bigsby could reduce his workload."
+          "summary": "Shipley rushed for 46 yards on 10 attempts against Dallas after Saquon Barkley departed with a stinger, giving him a possible starting opportunity at Arizona. Barkley's availability and a potential return by Tank Bigsby could reduce his workload.",
+          "matchup": {
+            "week": 13,
+            "opponent": "@ ARI"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 83,
+            "carries": 10,
+            "targets": 1,
+            "rushing_yards": 46,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 4.6,
+            "previous": [
+              {
+                "week": 5,
+                "snapPct": 21,
+                "carries": 5,
+                "targets": 2,
+                "rushing_yards": 6,
+                "receiving_yards": 7,
+                "receptions": 1,
+                "points": 8.3
+              },
+              {
+                "week": 11,
+                "snapPct": 36,
+                "carries": 4,
+                "targets": 0,
+                "rushing_yards": 9,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0.9
+              }
+            ]
+          }
         },
         {
           "rank": 3,
@@ -283,7 +1272,37 @@
           "team": "JAX",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Cameron caught five passes for 58 yards against Tennessee and could retain a larger receiving role at Chicago while Parker Washington recovers from a shoulder injury. Washington's return would threaten Cameron's playing time."
+          "summary": "Cameron caught five passes for 58 yards against Tennessee and could retain a larger receiving role at Chicago while Parker Washington recovers from a shoulder injury. Washington's return would threaten Cameron's playing time.",
+          "matchup": {
+            "week": 13,
+            "opponent": "@ CHI"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 68,
+            "targets": 6,
+            "receiving_yards": 58,
+            "receptions": 5,
+            "points": 10.8,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 33,
+                "targets": 3,
+                "receiving_yards": 67,
+                "receptions": 3,
+                "points": 15.7
+              },
+              {
+                "week": 11,
+                "snapPct": 39,
+                "targets": 7,
+                "receiving_yards": 44,
+                "receptions": 3,
+                "points": 7.4
+              }
+            ]
+          }
         },
         {
           "rank": 4,
@@ -291,7 +1310,37 @@
           "team": "PHI",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Lemon has reached five catches and 51 receiving yards in four of his last five games and visits Arizona this week. DeVonta Smith remains the primary receiver, and any extra opportunities from Dallas Goedert's shoulder injury depend on Goedert's availability."
+          "summary": "Lemon has reached five catches and 51 receiving yards in four of his last five games and visits Arizona this week. DeVonta Smith remains the primary receiver, and any extra opportunities from Dallas Goedert's shoulder injury depend on Goedert's availability.",
+          "matchup": {
+            "week": 13,
+            "opponent": "@ ARI"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 87,
+            "targets": 6,
+            "receiving_yards": 51,
+            "receptions": 5,
+            "points": 16.1,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 93,
+                "targets": 9,
+                "receiving_yards": 61,
+                "receptions": 6,
+                "points": 12.1
+              },
+              {
+                "week": 11,
+                "snapPct": 83,
+                "targets": 3,
+                "receiving_yards": 3,
+                "receptions": 1,
+                "points": 1.3
+              }
+            ]
+          }
         },
         {
           "rank": 5,
@@ -299,7 +1348,37 @@
           "team": "NYG",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Fields turned eight targets into 140 yards and a touchdown against Indianapolis and has earned substantial playing time ahead of the San Francisco matchup. His reliance on long completions makes another explosive box score uncertain."
+          "summary": "Fields turned eight targets into 140 yards and a touchdown against Indianapolis and has earned substantial playing time ahead of the San Francisco matchup. His reliance on long completions makes another explosive box score uncertain.",
+          "matchup": {
+            "week": 13,
+            "opponent": "vs SF"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 88,
+            "targets": 8,
+            "receiving_yards": 140,
+            "receptions": 4,
+            "points": 24,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 89,
+                "targets": 4,
+                "receiving_yards": 62,
+                "receptions": 3,
+                "points": 9.2
+              },
+              {
+                "week": 11,
+                "snapPct": 87,
+                "targets": 5,
+                "receiving_yards": 25,
+                "receptions": 2,
+                "points": 4.5
+              }
+            ]
+          }
         },
         {
           "rank": 6,
@@ -307,7 +1386,37 @@
           "team": "LAR",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Mumpfield has accumulated 150 receiving yards over two games with Puka Nacua sidelined and gets another opportunity Thursday against Kansas City. A difficult matchup and the eventual return of Davante Adams could limit his value."
+          "summary": "Mumpfield has accumulated 150 receiving yards over two games with Puka Nacua sidelined and gets another opportunity Thursday against Kansas City. A difficult matchup and the eventual return of Davante Adams could limit his value.",
+          "matchup": {
+            "week": 13,
+            "opponent": "vs KC"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 90,
+            "targets": 5,
+            "receiving_yards": 69,
+            "receptions": 4,
+            "points": 10.9,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 44,
+                "targets": 2,
+                "receiving_yards": 20,
+                "receptions": 2,
+                "points": 4
+              },
+              {
+                "week": 10,
+                "snapPct": 63,
+                "targets": 4,
+                "receiving_yards": 81,
+                "receptions": 3,
+                "points": 11.1
+              }
+            ]
+          }
         },
         {
           "rank": 7,
@@ -315,7 +1424,43 @@
           "team": "CIN",
           "position": "RB",
           "rostered": "Medium",
-          "summary": "Perine gained 64 rushing yards on 14 carries against New Orleans and has a chance to contribute again at Cleveland. Chase Brown remains involved and Perine received no passing targets last week."
+          "summary": "Perine gained 64 rushing yards on 14 carries against New Orleans and has a chance to contribute again at Cleveland. Chase Brown remains involved and Perine received no passing targets last week.",
+          "matchup": {
+            "week": 13,
+            "opponent": "@ CLE"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 49,
+            "carries": 14,
+            "targets": 0,
+            "rushing_yards": 64,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 6.4,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 30,
+                "carries": 6,
+                "targets": 4,
+                "rushing_yards": 14,
+                "receiving_yards": 25,
+                "receptions": 4,
+                "points": 13.9
+              },
+              {
+                "week": 11,
+                "snapPct": 50,
+                "carries": 6,
+                "targets": 4,
+                "rushing_yards": 26,
+                "receiving_yards": 71,
+                "receptions": 4,
+                "points": 13.7
+              }
+            ]
+          }
         },
         {
           "rank": 8,
@@ -323,7 +1468,43 @@
           "team": "PHI",
           "position": "QB",
           "rostered": "Low",
-          "summary": "Milton threw for 331 yards and three touchdowns against Dallas while adding a rushing score, making him an intriguing streaming option at Arizona. His limited track record as a starter leaves considerable uncertainty about repeat production."
+          "summary": "Milton threw for 331 yards and three touchdowns against Dallas while adding a rushing score, making him an intriguing streaming option at Arizona. His limited track record as a starter leaves considerable uncertainty about repeat production.",
+          "matchup": {
+            "week": 13,
+            "opponent": "@ ARI"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 100,
+            "attempts": 31,
+            "passing_yards": 331,
+            "passing_tds": 3,
+            "rushing_yards": 15,
+            "receptions": 0,
+            "points": 30.74,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 100,
+                "attempts": 34,
+                "passing_yards": 169,
+                "passing_tds": 0,
+                "rushing_yards": 64,
+                "receptions": 0,
+                "points": 13.16
+              },
+              {
+                "week": 11,
+                "snapPct": 100,
+                "attempts": 21,
+                "passing_yards": 141,
+                "passing_tds": 0,
+                "rushing_yards": 7,
+                "receptions": 0,
+                "points": 6.34
+              }
+            ]
+          }
         },
         {
           "rank": 9,
@@ -331,7 +1512,37 @@
           "team": "CHI",
           "position": "TE",
           "rostered": "Low",
-          "summary": "Roush caught five passes for 31 yards after Colston Loveland suffered a knee injury and could start against Jacksonville with Cole Kmet also sidelined. The rookie has limited established receiving production and Jacksonville presents a challenging matchup."
+          "summary": "Roush caught five passes for 31 yards after Colston Loveland suffered a knee injury and could start against Jacksonville with Cole Kmet also sidelined. The rookie has limited established receiving production and Jacksonville presents a challenging matchup.",
+          "matchup": {
+            "week": 13,
+            "opponent": "vs JAX"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 91,
+            "targets": 5,
+            "receiving_yards": 31,
+            "receptions": 5,
+            "points": 8.1,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 52,
+                "targets": 2,
+                "receiving_yards": 23,
+                "receptions": 2,
+                "points": 4.3
+              },
+              {
+                "week": 11,
+                "snapPct": 46,
+                "targets": 1,
+                "receiving_yards": 19,
+                "receptions": 1,
+                "points": 2.9
+              }
+            ]
+          }
         },
         {
           "rank": 10,
@@ -339,7 +1550,37 @@
           "team": "WAS",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Burks has recorded 308 receiving yards this season and could see more work at Tennessee following Antonio Williams' knee surgery. Stefon Diggs and Chig Okonkwo remain competition for targets, so Burks is a speculative depth addition."
+          "summary": "Burks has recorded 308 receiving yards this season and could see more work at Tennessee following Antonio Williams' knee surgery. Stefon Diggs and Chig Okonkwo remain competition for targets, so Burks is a speculative depth addition.",
+          "matchup": {
+            "week": 13,
+            "opponent": "@ TEN"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 57,
+            "targets": 2,
+            "receiving_yards": 18,
+            "receptions": 1,
+            "points": 2.8,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 61,
+                "targets": 3,
+                "receiving_yards": 27,
+                "receptions": 2,
+                "points": 4.7
+              },
+              {
+                "week": 11,
+                "snapPct": 72,
+                "targets": 3,
+                "receiving_yards": 30,
+                "receptions": 2,
+                "points": 5
+              }
+            ]
+          }
         }
       ]
     },
@@ -352,7 +1593,37 @@
           "team": "DEN",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Bryant caught eight passes for 115 yards and two scores against Miami and travels to face the Jets this week. Courtland Sutton and Jaylen Waddle still compete for targets, making his breakout difficult to project forward."
+          "summary": "Bryant caught eight passes for 115 yards and two scores against Miami and travels to face the Jets this week. Courtland Sutton and Jaylen Waddle still compete for targets, making his breakout difficult to project forward.",
+          "matchup": {
+            "week": 14,
+            "opponent": "@ NYJ"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 61,
+            "targets": 8,
+            "receiving_yards": 115,
+            "receptions": 8,
+            "points": 31.5,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 55,
+                "targets": 4,
+                "receiving_yards": 32,
+                "receptions": 3,
+                "points": 6.2
+              },
+              {
+                "week": 12,
+                "snapPct": 59,
+                "targets": 7,
+                "receiving_yards": 42,
+                "receptions": 4,
+                "points": 8.2
+              }
+            ]
+          }
         },
         {
           "rank": 2,
@@ -360,7 +1631,43 @@
           "team": "BAL",
           "position": "RB",
           "rostered": "Medium",
-          "summary": "Hill accumulated 291 scrimmage yards over his four games before Baltimore's bye and returns against Tampa Bay. Derrick Henry remains the starter, so Hill is more attractive in reception-based formats than as a guaranteed lead back."
+          "summary": "Hill accumulated 291 scrimmage yards over his four games before Baltimore's bye and returns against Tampa Bay. Derrick Henry remains the starter, so Hill is more attractive in reception-based formats than as a guaranteed lead back.",
+          "matchup": {
+            "week": 14,
+            "opponent": "vs TB"
+          },
+          "usage": {
+            "week": 12,
+            "snapPct": 44,
+            "carries": 8,
+            "targets": 3,
+            "rushing_yards": 41,
+            "receiving_yards": 24,
+            "receptions": 2,
+            "points": 14.5,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 48,
+                "carries": 3,
+                "targets": 7,
+                "rushing_yards": 4,
+                "receiving_yards": 34,
+                "receptions": 5,
+                "points": 8.8
+              },
+              {
+                "week": 11,
+                "snapPct": 55,
+                "carries": 6,
+                "targets": 5,
+                "rushing_yards": 69,
+                "receiving_yards": 27,
+                "receptions": 4,
+                "points": 19.6
+              }
+            ]
+          }
         },
         {
           "rank": 3,
@@ -368,7 +1675,43 @@
           "team": "CLE",
           "position": "RB",
           "rostered": "Medium",
-          "summary": "Sampson opened the Cincinnati game with a 17-yard touchdown run and has increasingly shared playing time with Quinshon Judkins ahead of Atlanta's visit. His limited rushing volume since returning from injury leaves him dependent on receiving work and efficiency."
+          "summary": "Sampson opened the Cincinnati game with a 17-yard touchdown run and has increasingly shared playing time with Quinshon Judkins ahead of Atlanta's visit. His limited rushing volume since returning from injury leaves him dependent on receiving work and efficiency.",
+          "matchup": {
+            "week": 14,
+            "opponent": "vs ATL"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 32,
+            "carries": 4,
+            "targets": 2,
+            "rushing_yards": 25,
+            "receiving_yards": 6,
+            "receptions": 1,
+            "points": 10.1,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 51,
+                "carries": 4,
+                "targets": 6,
+                "rushing_yards": 6,
+                "receiving_yards": 31,
+                "receptions": 4,
+                "points": 7.7
+              },
+              {
+                "week": 12,
+                "snapPct": 58,
+                "carries": 3,
+                "targets": 5,
+                "rushing_yards": 11,
+                "receiving_yards": 20,
+                "receptions": 3,
+                "points": 6.1
+              }
+            ]
+          }
         },
         {
           "rank": 4,
@@ -376,7 +1719,43 @@
           "team": "DET",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Vaki gained 50 rushing yards on nine attempts after Jahmyr Gibbs exited against Atlanta, giving him potential upside against Tennessee. Gibbs was reportedly cleared to return, so Vaki could remain a backup rather than inherit the starting job."
+          "summary": "Vaki gained 50 rushing yards on nine attempts after Jahmyr Gibbs exited against Atlanta, giving him potential upside against Tennessee. Gibbs was reportedly cleared to return, so Vaki could remain a backup rather than inherit the starting job.",
+          "matchup": {
+            "week": 14,
+            "opponent": "vs TEN"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 38,
+            "carries": 9,
+            "targets": 1,
+            "rushing_yards": 50,
+            "receiving_yards": 4,
+            "receptions": 1,
+            "points": 6.4,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 22,
+                "carries": 1,
+                "targets": 1,
+                "rushing_yards": -1,
+                "receiving_yards": 7,
+                "receptions": 1,
+                "points": 1.6
+              },
+              {
+                "week": 12,
+                "snapPct": 25,
+                "carries": 6,
+                "targets": 3,
+                "rushing_yards": 19,
+                "receiving_yards": -4,
+                "receptions": 2,
+                "points": 3.5
+              }
+            ]
+          }
         },
         {
           "rank": 5,
@@ -384,7 +1763,43 @@
           "team": "TEN",
           "position": "QB",
           "rostered": "Medium",
-          "summary": "Ward has passed for at least 230 yards in five consecutive games and visits Detroit in Week 14. His recent rushing touchdowns boost his ceiling but cannot be counted on every week."
+          "summary": "Ward has passed for at least 230 yards in five consecutive games and visits Detroit in Week 14. His recent rushing touchdowns boost his ceiling but cannot be counted on every week.",
+          "matchup": {
+            "week": 14,
+            "opponent": "@ DET"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 100,
+            "attempts": 25,
+            "passing_yards": 285,
+            "passing_tds": 2,
+            "rushing_yards": 7,
+            "receptions": 0,
+            "points": 26.1,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 100,
+                "attempts": 30,
+                "passing_yards": 248,
+                "passing_tds": 2,
+                "rushing_yards": 3,
+                "receptions": 0,
+                "points": 24.22
+              },
+              {
+                "week": 12,
+                "snapPct": 100,
+                "attempts": 36,
+                "passing_yards": 253,
+                "passing_tds": 1,
+                "rushing_yards": 43,
+                "receptions": 0,
+                "points": 24.42
+              }
+            ]
+          }
         },
         {
           "rank": 6,
@@ -392,7 +1807,37 @@
           "team": "SF",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Allen produced 99 receiving yards and a touchdown in Week 13 with Deebo Samuel absent and faces the Rams next. Samuel's availability could change the distribution of targets and reduce Allen's workload."
+          "summary": "Allen produced 99 receiving yards and a touchdown in Week 13 with Deebo Samuel absent and faces the Rams next. Samuel's availability could change the distribution of targets and reduce Allen's workload.",
+          "matchup": {
+            "week": 14,
+            "opponent": "vs LAR"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 63,
+            "targets": 7,
+            "receiving_yards": 99,
+            "receptions": 7,
+            "points": 22.9,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 57,
+                "targets": 4,
+                "receiving_yards": 38,
+                "receptions": 3,
+                "points": 6.8
+              },
+              {
+                "week": 12,
+                "snapPct": 53,
+                "targets": 3,
+                "receiving_yards": 13,
+                "receptions": 2,
+                "points": 3.3
+              }
+            ]
+          }
         },
         {
           "rank": 7,
@@ -400,7 +1845,43 @@
           "team": "NO",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Estime rushed for 106 yards on 19 attempts in Week 13 and gets Carolina next. Travis Etienne remains part of the backfield, leaving Estime's future carry share uncertain."
+          "summary": "Estime rushed for 106 yards on 19 attempts in Week 13 and gets Carolina next. Travis Etienne remains part of the backfield, leaving Estime's future carry share uncertain.",
+          "matchup": {
+            "week": 14,
+            "opponent": "@ CAR"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 49,
+            "carries": 19,
+            "targets": 0,
+            "rushing_yards": 106,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 10.6,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 43,
+                "carries": 7,
+                "targets": 1,
+                "rushing_yards": 6,
+                "receiving_yards": 5,
+                "receptions": 1,
+                "points": 2.1
+              },
+              {
+                "week": 12,
+                "snapPct": 41,
+                "carries": 6,
+                "targets": 0,
+                "rushing_yards": 21,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 2.1
+              }
+            ]
+          }
         },
         {
           "rank": 8,
@@ -408,7 +1889,37 @@
           "team": "MIA",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Douglas has averaged just over seven targets per game since returning in Week 7 and faces Chicago on Sunday. Inconsistent conversion of those opportunities into catches makes him a volatile flex option."
+          "summary": "Douglas has averaged just over seven targets per game since returning in Week 7 and faces Chicago on Sunday. Inconsistent conversion of those opportunities into catches makes him a volatile flex option.",
+          "matchup": {
+            "week": 14,
+            "opponent": "vs CHI"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 70,
+            "targets": 6,
+            "receiving_yards": 70,
+            "receptions": 4,
+            "points": 11,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 75,
+                "targets": 10,
+                "receiving_yards": 30,
+                "receptions": 2,
+                "points": 5
+              },
+              {
+                "week": 12,
+                "snapPct": 86,
+                "targets": 9,
+                "receiving_yards": 49,
+                "receptions": 3,
+                "points": 7.9
+              }
+            ]
+          }
         },
         {
           "rank": 9,
@@ -416,7 +1927,43 @@
           "team": "CLE",
           "position": "QB",
           "rostered": "Low",
-          "summary": "Sanders threw two touchdown passes and ran for 75 yards against Cincinnati before this week's home game against Atlanta. He has made only two starts this season, leaving his fantasy floor uncertain."
+          "summary": "Sanders threw two touchdown passes and ran for 75 yards against Cincinnati before this week's home game against Atlanta. He has made only two starts this season, leaving his fantasy floor uncertain.",
+          "matchup": {
+            "week": 14,
+            "opponent": "vs ATL"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 100,
+            "attempts": 21,
+            "passing_yards": 209,
+            "passing_tds": 2,
+            "rushing_yards": 75,
+            "receptions": 0,
+            "points": 23.86,
+            "previous": [
+              {
+                "week": 9,
+                "snapPct": 100,
+                "attempts": 31,
+                "passing_yards": 297,
+                "passing_tds": 2,
+                "rushing_yards": 28,
+                "receptions": 0,
+                "points": 22.68
+              },
+              {
+                "week": 12,
+                "snapPct": 1,
+                "attempts": 1,
+                "passing_yards": 0,
+                "passing_tds": 0,
+                "rushing_yards": 0,
+                "receptions": 0,
+                "points": 0
+              }
+            ]
+          }
         },
         {
           "rank": 10,
@@ -424,7 +1971,37 @@
           "team": "SEA",
           "position": "TE",
           "rostered": "Medium",
-          "summary": "Barner scored twice on short rushing plays against Dallas and faces the Giants this week. His modest receiving workload means he may disappoint when Seattle does not give him goal-line carries."
+          "summary": "Barner scored twice on short rushing plays against Dallas and faces the Giants this week. His modest receiving workload means he may disappoint when Seattle does not give him goal-line carries.",
+          "matchup": {
+            "week": 14,
+            "opponent": "vs NYG"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 90,
+            "targets": 2,
+            "receiving_yards": 34,
+            "receptions": 1,
+            "points": 16.6,
+            "previous": [
+              {
+                "week": 10,
+                "snapPct": 84,
+                "targets": 3,
+                "receiving_yards": 19,
+                "receptions": 3,
+                "points": 4.9
+              },
+              {
+                "week": 12,
+                "snapPct": 100,
+                "targets": 6,
+                "receiving_yards": 16,
+                "receptions": 4,
+                "points": 5.6
+              }
+            ]
+          }
         }
       ]
     },
@@ -437,7 +2014,37 @@
           "team": "DEN",
           "position": "WR",
           "rostered": "Medium",
-          "summary": "Bryant has scored in consecutive games and gained 79 receiving yards against the Jets before traveling to Las Vegas. Denver has other established receivers, so his recent scoring pace is not assured."
+          "summary": "Bryant has scored in consecutive games and gained 79 receiving yards against the Jets before traveling to Las Vegas. Denver has other established receivers, so his recent scoring pace is not assured.",
+          "matchup": {
+            "week": 15,
+            "opponent": "@ LV"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 78,
+            "targets": 6,
+            "receiving_yards": 79,
+            "receptions": 4,
+            "points": 17.9,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 59,
+                "targets": 7,
+                "receiving_yards": 42,
+                "receptions": 4,
+                "points": 8.2
+              },
+              {
+                "week": 13,
+                "snapPct": 61,
+                "targets": 8,
+                "receiving_yards": 115,
+                "receptions": 8,
+                "points": 31.5
+              }
+            ]
+          }
         },
         {
           "rank": 2,
@@ -445,7 +2052,37 @@
           "team": "TB",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Hurst drew nine targets against Baltimore and has a home matchup with New Orleans. His role is still developing alongside Emeka Egbuka and Chris Godwin."
+          "summary": "Hurst drew nine targets against Baltimore and has a home matchup with New Orleans. His role is still developing alongside Emeka Egbuka and Chris Godwin.",
+          "matchup": {
+            "week": 15,
+            "opponent": "vs NO"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 92,
+            "targets": 9,
+            "receiving_yards": 75,
+            "receptions": 6,
+            "points": 25.5,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 66,
+                "targets": 6,
+                "receiving_yards": 46,
+                "receptions": 3,
+                "points": 7.6
+              },
+              {
+                "week": 13,
+                "snapPct": 57,
+                "targets": 3,
+                "receiving_yards": 37,
+                "receptions": 2,
+                "points": 5.7
+              }
+            ]
+          }
         },
         {
           "rank": 3,
@@ -453,7 +2090,43 @@
           "team": "IND",
           "position": "QB",
           "rostered": "Low",
-          "summary": "Richardson has delivered two top-ten fantasy quarterback finishes in his recent starts and visits Tennessee. His rushing ability raises his ceiling but inconsistent passing can undermine his floor."
+          "summary": "Richardson has delivered two top-ten fantasy quarterback finishes in his recent starts and visits Tennessee. His rushing ability raises his ceiling but inconsistent passing can undermine his floor.",
+          "matchup": {
+            "week": 15,
+            "opponent": "@ TEN"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 100,
+            "attempts": 31,
+            "passing_yards": 210,
+            "passing_tds": 3,
+            "rushing_yards": 61,
+            "receptions": 0,
+            "points": 26.5,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 6,
+                "attempts": 2,
+                "passing_yards": 0,
+                "passing_tds": 0,
+                "rushing_yards": 2,
+                "receptions": 0,
+                "points": 0.2
+              },
+              {
+                "week": 12,
+                "snapPct": 100,
+                "attempts": 25,
+                "passing_yards": 198,
+                "passing_tds": 0,
+                "rushing_yards": 53,
+                "receptions": 1,
+                "points": 17.42
+              }
+            ]
+          }
         },
         {
           "rank": 4,
@@ -461,7 +2134,43 @@
           "team": "CLE",
           "position": "RB",
           "rostered": "Low",
-          "summary": "Sanders exceeded 100 rushing yards against Atlanta while Quinshon Judkins was sidelined and next faces the Giants. A return by Judkins from concussion protocol could sharply reduce his opportunities."
+          "summary": "Sanders exceeded 100 rushing yards against Atlanta while Quinshon Judkins was sidelined and next faces the Giants. A return by Judkins from concussion protocol could sharply reduce his opportunities.",
+          "matchup": {
+            "week": 15,
+            "opponent": "@ NYG"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 51,
+            "carries": 24,
+            "targets": 0,
+            "rushing_yards": 107,
+            "receiving_yards": 0,
+            "receptions": 0,
+            "points": 22.7,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 0,
+                "carries": 0,
+                "targets": 0,
+                "rushing_yards": 0,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0
+              },
+              {
+                "week": 13,
+                "snapPct": 7,
+                "carries": 4,
+                "targets": 0,
+                "rushing_yards": 13,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 1.3
+              }
+            ]
+          }
         },
         {
           "rank": 5,
@@ -469,7 +2178,43 @@
           "team": "BAL",
           "position": "RB",
           "rostered": "Medium",
-          "summary": "Hill gained 99 yards from scrimmage against Tampa Bay and visits Pittsburgh this week. Derrick Henry remains the primary rushing option, limiting Hill's dependable carry volume."
+          "summary": "Hill gained 99 yards from scrimmage against Tampa Bay and visits Pittsburgh this week. Derrick Henry remains the primary rushing option, limiting Hill's dependable carry volume.",
+          "matchup": {
+            "week": 15,
+            "opponent": "@ PIT"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 40,
+            "carries": 4,
+            "targets": 3,
+            "rushing_yards": 84,
+            "receiving_yards": 15,
+            "receptions": 3,
+            "points": 12.9,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 55,
+                "carries": 6,
+                "targets": 5,
+                "rushing_yards": 69,
+                "receiving_yards": 27,
+                "receptions": 4,
+                "points": 19.6
+              },
+              {
+                "week": 12,
+                "snapPct": 44,
+                "carries": 8,
+                "targets": 3,
+                "rushing_yards": 41,
+                "receiving_yards": 24,
+                "receptions": 2,
+                "points": 14.5
+              }
+            ]
+          }
         },
         {
           "rank": 6,
@@ -477,7 +2222,43 @@
           "team": "CLE",
           "position": "RB",
           "rostered": "Medium",
-          "summary": "Sampson contributed 101 scrimmage yards in Week 14 and can help through the passing game against the Giants. His rushing workload could shrink if Judkins returns."
+          "summary": "Sampson contributed 101 scrimmage yards in Week 14 and can help through the passing game against the Giants. His rushing workload could shrink if Judkins returns.",
+          "matchup": {
+            "week": 15,
+            "opponent": "@ NYG"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 49,
+            "carries": 10,
+            "targets": 6,
+            "rushing_yards": 45,
+            "receiving_yards": 56,
+            "receptions": 6,
+            "points": 16.1,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 58,
+                "carries": 3,
+                "targets": 5,
+                "rushing_yards": 11,
+                "receiving_yards": 20,
+                "receptions": 3,
+                "points": 6.1
+              },
+              {
+                "week": 13,
+                "snapPct": 32,
+                "carries": 4,
+                "targets": 2,
+                "rushing_yards": 25,
+                "receiving_yards": 6,
+                "receptions": 1,
+                "points": 10.1
+              }
+            ]
+          }
         },
         {
           "rank": 7,
@@ -485,7 +2266,43 @@
           "team": "TB",
           "position": "QB",
           "rostered": "Medium",
-          "summary": "Mayfield threw four touchdown passes against Baltimore and hosts New Orleans this week. Tampa Bay could lean on its running game if it establishes an early lead."
+          "summary": "Mayfield threw four touchdown passes against Baltimore and hosts New Orleans this week. Tampa Bay could lean on its running game if it establishes an early lead.",
+          "matchup": {
+            "week": 15,
+            "opponent": "vs NO"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 100,
+            "attempts": 47,
+            "passing_yards": 306,
+            "passing_tds": 4,
+            "rushing_yards": 0,
+            "receptions": 0,
+            "points": 28.24,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 100,
+                "attempts": 46,
+                "passing_yards": 323,
+                "passing_tds": 1,
+                "rushing_yards": 20,
+                "receptions": 0,
+                "points": 14.92
+              },
+              {
+                "week": 13,
+                "snapPct": 100,
+                "attempts": 27,
+                "passing_yards": 234,
+                "passing_tds": 1,
+                "rushing_yards": 20,
+                "receptions": 0,
+                "points": 19.36
+              }
+            ]
+          }
         },
         {
           "rank": 8,
@@ -493,7 +2310,37 @@
           "team": "ARI",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Wallace recorded 114 receiving yards against Philadelphia before Arizona's bye and now faces the Jets. One breakout game does not establish a reliable weekly target share."
+          "summary": "Wallace recorded 114 receiving yards against Philadelphia before Arizona's bye and now faces the Jets. One breakout game does not establish a reliable weekly target share.",
+          "matchup": {
+            "week": 15,
+            "opponent": "vs NYJ"
+          },
+          "usage": {
+            "week": 13,
+            "snapPct": 73,
+            "targets": 10,
+            "receiving_yards": 114,
+            "receptions": 10,
+            "points": 21.4,
+            "previous": [
+              {
+                "week": 11,
+                "snapPct": 64,
+                "targets": 7,
+                "receiving_yards": 57,
+                "receptions": 4,
+                "points": 9.7
+              },
+              {
+                "week": 12,
+                "snapPct": 33,
+                "targets": 5,
+                "receiving_yards": 29,
+                "receptions": 3,
+                "points": 5.9
+              }
+            ]
+          }
         },
         {
           "rank": 9,
@@ -501,7 +2348,37 @@
           "team": "HOU",
           "position": "WR",
           "rostered": "Low",
-          "summary": "Hutchinson drew ten targets in Week 14 and faces Jacksonville at home. Competition for passes in Houston makes his weekly volume uncertain."
+          "summary": "Hutchinson drew ten targets in Week 14 and faces Jacksonville at home. Competition for passes in Houston makes his weekly volume uncertain.",
+          "matchup": {
+            "week": 15,
+            "opponent": "vs JAX"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 62,
+            "targets": 10,
+            "receiving_yards": 47,
+            "receptions": 6,
+            "points": 16.7,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 79,
+                "targets": 3,
+                "receiving_yards": 11,
+                "receptions": 1,
+                "points": 2.1
+              },
+              {
+                "week": 13,
+                "snapPct": 80,
+                "targets": 7,
+                "receiving_yards": 83,
+                "receptions": 4,
+                "points": 12.3
+              }
+            ]
+          }
         },
         {
           "rank": 10,
@@ -509,7 +2386,43 @@
           "team": "TEN",
           "position": "QB",
           "rostered": "Medium",
-          "summary": "Ward passed for 289 yards and two touchdowns against Detroit and hosts Indianapolis this week. His recent production is encouraging but does not eliminate the risk of a low-scoring game."
+          "summary": "Ward passed for 289 yards and two touchdowns against Detroit and hosts Indianapolis this week. His recent production is encouraging but does not eliminate the risk of a low-scoring game.",
+          "matchup": {
+            "week": 15,
+            "opponent": "vs IND"
+          },
+          "usage": {
+            "week": 14,
+            "snapPct": 100,
+            "attempts": 40,
+            "passing_yards": 256,
+            "passing_tds": 2,
+            "rushing_yards": 33,
+            "receptions": 0,
+            "points": 21.54,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 100,
+                "attempts": 36,
+                "passing_yards": 253,
+                "passing_tds": 1,
+                "rushing_yards": 43,
+                "receptions": 0,
+                "points": 24.42
+              },
+              {
+                "week": 13,
+                "snapPct": 100,
+                "attempts": 25,
+                "passing_yards": 285,
+                "passing_tds": 2,
+                "rushing_yards": 7,
+                "receptions": 0,
+                "points": 26.1
+              }
+            ]
+          }
         }
       ]
     }
