@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "rosteredNote": "Estimated rostered level, not measured percentages. Low = less widely rostered (more likely available); Medium = mixed; High = widely rostered (less likely available).",
   "weeks": {
     "10": {
@@ -425,6 +425,91 @@
           "position": "TE",
           "rostered": "Medium",
           "summary": "Barner scored twice on short rushing plays against Dallas and faces the Giants this week. His modest receiving workload means he may disappoint when Seattle does not give him goal-line carries."
+        }
+      ]
+    },
+    "15": {
+      "updated": "2026-12-15",
+      "players": [
+        {
+          "rank": 1,
+          "name": "Pat Bryant",
+          "team": "DEN",
+          "position": "WR",
+          "rostered": "Medium",
+          "summary": "Bryant has scored in consecutive games and gained 79 receiving yards against the Jets before traveling to Las Vegas. Denver has other established receivers, so his recent scoring pace is not assured."
+        },
+        {
+          "rank": 2,
+          "name": "Ted Hurst III",
+          "team": "TB",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Hurst drew nine targets against Baltimore and has a home matchup with New Orleans. His role is still developing alongside Emeka Egbuka and Chris Godwin."
+        },
+        {
+          "rank": 3,
+          "name": "Anthony Richardson",
+          "team": "IND",
+          "position": "QB",
+          "rostered": "Low",
+          "summary": "Richardson has delivered two top-ten fantasy quarterback finishes in his recent starts and visits Tennessee. His rushing ability raises his ceiling but inconsistent passing can undermine his floor."
+        },
+        {
+          "rank": 4,
+          "name": "Raheim Sanders",
+          "team": "CLE",
+          "position": "RB",
+          "rostered": "Low",
+          "summary": "Sanders exceeded 100 rushing yards against Atlanta while Quinshon Judkins was sidelined and next faces the Giants. A return by Judkins from concussion protocol could sharply reduce his opportunities."
+        },
+        {
+          "rank": 5,
+          "name": "Justice Hill",
+          "team": "BAL",
+          "position": "RB",
+          "rostered": "Medium",
+          "summary": "Hill gained 99 yards from scrimmage against Tampa Bay and visits Pittsburgh this week. Derrick Henry remains the primary rushing option, limiting Hill's dependable carry volume."
+        },
+        {
+          "rank": 6,
+          "name": "Dylan Sampson",
+          "team": "CLE",
+          "position": "RB",
+          "rostered": "Medium",
+          "summary": "Sampson contributed 101 scrimmage yards in Week 14 and can help through the passing game against the Giants. His rushing workload could shrink if Judkins returns."
+        },
+        {
+          "rank": 7,
+          "name": "Baker Mayfield",
+          "team": "TB",
+          "position": "QB",
+          "rostered": "Medium",
+          "summary": "Mayfield threw four touchdown passes against Baltimore and hosts New Orleans this week. Tampa Bay could lean on its running game if it establishes an early lead."
+        },
+        {
+          "rank": 8,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Wallace recorded 114 receiving yards against Philadelphia before Arizona's bye and now faces the Jets. One breakout game does not establish a reliable weekly target share."
+        },
+        {
+          "rank": 9,
+          "name": "Xavier Hutchinson",
+          "team": "HOU",
+          "position": "WR",
+          "rostered": "Low",
+          "summary": "Hutchinson drew ten targets in Week 14 and faces Jacksonville at home. Competition for passes in Houston makes his weekly volume uncertain."
+        },
+        {
+          "rank": 10,
+          "name": "Cam Ward",
+          "team": "TEN",
+          "position": "QB",
+          "rostered": "Medium",
+          "summary": "Ward passed for 289 yards and two touchdowns against Detroit and hosts Indianapolis this week. His recent production is encouraging but does not eliminate the risk of a low-scoring game."
         }
       ]
     }
