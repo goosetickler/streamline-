@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "rosteredNote": "Estimated rostered level, not measured percentages. Low = less widely rostered (more likely available); Medium = mixed; High = widely rostered (less likely available).",
   "weeks": {
     "10": {
@@ -2846,6 +2846,415 @@
         }
       ],
       "updated": "2026-12-22"
+    },
+    "17": {
+      "updated": "2026-12-29",
+      "players": [
+        {
+          "rank": 1,
+          "name": "Justice Hill",
+          "team": "BAL",
+          "position": "RB",
+          "rostered": "Medium",
+          "matchup": {
+            "week": 17,
+            "opponent": "@ CIN"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 54,
+            "carries": 16,
+            "targets": 2,
+            "rushing_yards": 102,
+            "receiving_yards": 1,
+            "receptions": 1,
+            "points": 17.3,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 40,
+                "carries": 4,
+                "targets": 3,
+                "rushing_yards": 84,
+                "receiving_yards": 15,
+                "receptions": 3,
+                "points": 12.9
+              },
+              {
+                "week": 15,
+                "snapPct": 47,
+                "carries": 7,
+                "targets": 7,
+                "rushing_yards": 31,
+                "receiving_yards": 39,
+                "receptions": 6,
+                "points": 13
+              }
+            ]
+          },
+          "summary": "Hill ran for 102 yards on 16 carries and has increased his snap share three games running. He still played just 54% of the snaps, leaving room for a lighter workload in Cincinnati."
+        },
+        {
+          "rank": 2,
+          "name": "Antonio Williams",
+          "team": "WAS",
+          "position": "WR",
+          "rostered": "Medium",
+          "matchup": {
+            "week": 17,
+            "opponent": "@ JAX"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 79,
+            "targets": 6,
+            "receiving_yards": 103,
+            "receptions": 5,
+            "points": 21.3,
+            "previous": [
+              {
+                "week": 12,
+                "snapPct": 70,
+                "targets": 4,
+                "receiving_yards": 32,
+                "receptions": 4,
+                "points": 7.2
+              },
+              {
+                "week": 15,
+                "snapPct": 44,
+                "targets": 5,
+                "receiving_yards": 46,
+                "receptions": 4,
+                "points": 14.6
+              }
+            ]
+          },
+          "summary": "Williams caught five passes for 103 yards as his snap share climbed from 44% to 79%. Six targets give him little margin for missed connections in Jacksonville."
+        },
+        {
+          "rank": 3,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "position": "WR",
+          "rostered": "Medium",
+          "matchup": {
+            "week": 17,
+            "opponent": "vs LV"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 92,
+            "targets": 7,
+            "receiving_yards": 42,
+            "receptions": 4,
+            "points": 9,
+            "previous": [
+              {
+                "week": 13,
+                "snapPct": 73,
+                "targets": 10,
+                "receiving_yards": 114,
+                "receptions": 10,
+                "points": 21.4
+              },
+              {
+                "week": 15,
+                "snapPct": 80,
+                "targets": 10,
+                "receiving_yards": 84,
+                "receptions": 5,
+                "points": 19.4
+              }
+            ]
+          },
+          "summary": "Wallace has drawn 27 targets in his last three appearances and played 92% of the snaps last week. His latest seven targets yielded only 42 yards, so volume alone may not carry him against Las Vegas."
+        },
+        {
+          "rank": 4,
+          "name": "Audric Estimé",
+          "team": "NO",
+          "position": "RB",
+          "rostered": "Low",
+          "matchup": {
+            "week": 17,
+            "opponent": "@ ATL"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 45,
+            "carries": 15,
+            "targets": 3,
+            "rushing_yards": 79,
+            "receiving_yards": 8,
+            "receptions": 3,
+            "points": 23.7,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 38,
+                "carries": 4,
+                "targets": 0,
+                "rushing_yards": 8,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0.8
+              },
+              {
+                "week": 15,
+                "snapPct": 35,
+                "carries": 5,
+                "targets": 2,
+                "rushing_yards": 57,
+                "receiving_yards": 16,
+                "receptions": 2,
+                "points": 21.3
+              }
+            ]
+          },
+          "summary": "Estimé turned 15 carries and three catches into 87 yards last week. He played just 45% of the snaps and had only five carries the week before."
+        },
+        {
+          "rank": 5,
+          "name": "Konata Mumpfield",
+          "team": "LAR",
+          "position": "WR",
+          "rostered": "Low",
+          "matchup": {
+            "week": 17,
+            "opponent": "@ TB"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 87,
+            "targets": 12,
+            "receiving_yards": 73,
+            "receptions": 6,
+            "points": 13.3,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 97,
+                "targets": 7,
+                "receiving_yards": 47,
+                "receptions": 5,
+                "points": 9.7
+              },
+              {
+                "week": 15,
+                "snapPct": 85,
+                "targets": 6,
+                "receiving_yards": 45,
+                "receptions": 6,
+                "points": 16.9
+              }
+            ]
+          },
+          "summary": "Mumpfield drew 12 targets and gained 73 yards in Week 16. A healthier Rams receiving corps could pull him back toward the six targets he saw in Week 15."
+        },
+        {
+          "rank": 6,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "position": "WR",
+          "rostered": "Medium",
+          "matchup": {
+            "week": 17,
+            "opponent": "@ ATL"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 73,
+            "targets": 10,
+            "receiving_yards": 86,
+            "receptions": 6,
+            "points": 14.6,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 73,
+                "targets": 5,
+                "receiving_yards": 26,
+                "receptions": 3,
+                "points": 11.6
+              },
+              {
+                "week": 15,
+                "snapPct": 69,
+                "targets": 5,
+                "receiving_yards": 38,
+                "receptions": 4,
+                "points": 7.8
+              }
+            ]
+          },
+          "summary": "Tyson caught six passes for 86 yards on ten targets last week. He saw just five targets in each of his previous two games, making another double-digit workload uncertain."
+        },
+        {
+          "rank": 7,
+          "name": "Savion Williams",
+          "team": "GB",
+          "position": "WR",
+          "rostered": "Low",
+          "matchup": {
+            "week": 17,
+            "opponent": "vs HOU"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 60,
+            "targets": 8,
+            "receiving_yards": 105,
+            "receptions": 6,
+            "points": 22.5,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 63,
+                "targets": 5,
+                "receiving_yards": 34,
+                "receptions": 3,
+                "points": 9.2
+              },
+              {
+                "week": 15,
+                "snapPct": 64,
+                "targets": 6,
+                "receiving_yards": 62,
+                "receptions": 5,
+                "points": 11.2
+              }
+            ]
+          },
+          "summary": "Williams has seen his targets climb from five to six to eight and just posted 105 receiving yards. He played only 60% of the snaps, his lowest share in three games."
+        },
+        {
+          "rank": 8,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "position": "QB",
+          "rostered": "Low",
+          "matchup": {
+            "week": 17,
+            "opponent": "@ ATL"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 100,
+            "attempts": 27,
+            "passing_yards": 293,
+            "passing_tds": 3,
+            "rushing_yards": 8,
+            "receptions": 0,
+            "points": 24.52,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 100,
+                "attempts": 35,
+                "passing_yards": 327,
+                "passing_tds": 2,
+                "rushing_yards": 18,
+                "receptions": 0,
+                "points": 30.88
+              },
+              {
+                "week": 15,
+                "snapPct": 100,
+                "attempts": 35,
+                "passing_yards": 241,
+                "passing_tds": 1,
+                "rushing_yards": 14,
+                "receptions": 1,
+                "points": 13.84
+              }
+            ]
+          },
+          "summary": "Rattler threw for 293 yards and three touchdowns on 27 attempts last week. He needed 35 attempts for one touchdown the week before, so another big score depends on efficiency."
+        },
+        {
+          "rank": 9,
+          "name": "Anthony Richardson",
+          "team": "IND",
+          "position": "QB",
+          "rostered": "Medium",
+          "matchup": {
+            "week": 17,
+            "opponent": "@ CLE"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 93,
+            "attempts": 33,
+            "passing_yards": 203,
+            "passing_tds": 1,
+            "rushing_yards": 83,
+            "receptions": 0,
+            "points": 18.42,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 100,
+                "attempts": 31,
+                "passing_yards": 210,
+                "passing_tds": 3,
+                "rushing_yards": 61,
+                "receptions": 0,
+                "points": 26.5
+              },
+              {
+                "week": 15,
+                "snapPct": 100,
+                "attempts": 32,
+                "passing_yards": 145,
+                "passing_tds": 0,
+                "rushing_yards": 46,
+                "receptions": 0,
+                "points": 16.4
+              }
+            ]
+          },
+          "summary": "Richardson rushed for 83 yards last week and at least 46 in each of his last three starts. He has thrown only one touchdown across his last two games."
+        },
+        {
+          "rank": 10,
+          "name": "Brenton Strange",
+          "team": "JAX",
+          "position": "TE",
+          "rostered": "Low",
+          "matchup": {
+            "week": 17,
+            "opponent": "vs WAS"
+          },
+          "usage": {
+            "week": 16,
+            "snapPct": 68,
+            "targets": 5,
+            "receiving_yards": 40,
+            "receptions": 3,
+            "points": 7.5,
+            "previous": [
+              {
+                "week": 14,
+                "snapPct": 67,
+                "targets": 1,
+                "receiving_yards": 0,
+                "receptions": 0,
+                "points": 0
+              },
+              {
+                "week": 15,
+                "snapPct": 78,
+                "targets": 2,
+                "receiving_yards": 20,
+                "receptions": 2,
+                "points": 4
+              }
+            ]
+          },
+          "summary": "Strange caught three passes for 40 yards on five targets heading into the Washington matchup. His previous two games produced just three targets combined."
+        }
+      ]
     }
   }
 }
